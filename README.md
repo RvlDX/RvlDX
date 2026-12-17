@@ -1,79 +1,84 @@
-<a href="https://komarev.com/ghpvc/?username=RvlDX">
-<img align="right" src="https://komarev.com/ghpvc/?username=RvlDX&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
-</a>
-<br>
-
-<h1 align="center">&#10022; Hi I'm Muhammad Awaluddin Azhari Ihsan &nbsp;&#10022;</h1>
-
-<div>
-  <div>
-  </div>
-</div>
-
-### 🛠 &nbsp;Languages,OS, & Tools I Know...
-
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/-PHP-05122A?style=flat&logo=php)&nbsp;
-![WordPress](https://img.shields.io/badge/-WordPress-blue?style=flat&logo=wordpress)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![JSON](https://img.shields.io/badge/-JSON-02569B?style=flat&logo=json)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=flat&logo=Canva&logoColor=white)&nbsp;
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Laravel](https://img.shields.io/badge/-Laravel%20-05122A?style=flat&logo=laravel)&nbsp;
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)&nbsp;
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)&nbsp;
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)&nbsp;
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)&nbsp;
-![MS Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat&logo=microsoft-office&logoColor=white)&nbsp;
-
-### ⚙️ &nbsp;GitHub Analytics
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:8b5cf6&height=210&section=header&text=RevolverDX&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Web%20%2F%2F%20Android%20Kernel%20%2F%2F%20Linux%20%2F%2F%20Networking&descAlignY=55&descSize=16" alt="RevolverDX Banner" />
+</p>
 
 <p align="center">
-<a href="https://github.com/RvlDX"><img alt="RevolverDX Github Stats" src="https://github-readme-stats.vercel.app/api?username=RvlDX&theme=radical" height="100px" width="49.5%"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Web+Apps+%26+Backend;Android+Custom+Kernel;Systems%2C+Linux+%26+Networking" alt="Typing SVG" />
+</p>
 
 <p align="center">
-<a href="https://github.com/RvlDX"><img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RvlDX&theme=radical" height="100px" width="49.5%"/></a>
+  <a href="https://discord.gg/9JFDQq7E"><img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=8b5cf6" alt="Discord" /></a>
+  <a href="https://www.linkedin.com/in/rvldx"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/muhawlddn_024"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=8b5cf6" alt="Instagram" /></a>
+  <a href="https://github.com/RvlDX?tab=followers"><img src="https://img.shields.io/github/followers/RvlDX?label=Followers&style=for-the-badge&color=8b5cf6&labelColor=0d1117&logo=github&logoColor=a78bfa" alt="Followers" /></a>
+  <a href="https://github.com/RvlDX?tab=repositories"><img src="https://img.shields.io/github/stars/RvlDX?affiliations=OWNER&label=Stars&style=for-the-badge&color=8b5cf6&labelColor=0d1117&logo=github&logoColor=a78bfa" alt="Stars" /></a>
+  <img src="https://komarev.com/ghpvc/?username=RvlDX&label=VIEWS&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
+</p>
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2" alt="divider" />
+</p>
 
-### ⚙️ &nbsp;Detail My Activity On Github
+<h3 align="center">Tech Stack & Arsenal</h3>
 
-![Al Siam's Graph](https://github-readme-activity-graph.vercel.app/graph?username=RvlDX&custom_title=RevolverDX%20Daily%20Github%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vue,laravel,php,js,py,java,html,css,tailwind,bootstrap,htmx,wordpress,c,cpp,bash,android,linux,debian,ubuntu,windows,mysql,git,github,vscode&perline=12&theme=dark" alt="Tech Stack" />
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Clang-0d1117?style=for-the-badge&logo=llvm&logoColor=FFFFFF" alt="Clang" />
+  <img src="https://img.shields.io/badge/MikroTik-0d1117?style=for-the-badge&logo=mikrotik&logoColor=FFFFFF" alt="MikroTik" />
+  <img src="https://img.shields.io/badge/MariaDB-0d1117?style=for-the-badge&logo=mariadb&logoColor=C0765A" alt="MariaDB" />
+</p>
 
-### 🤝🏻 &nbsp;Connect with Me
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2" alt="divider" />
+</p>
 
-<div>
- <div>
-  <p align="right">
+<h3 align="center">GitHub Analytics</h3>
 
-   &nbsp;&#10022; Feel free to reach me at:
+<p align="center">
+  <a href="https://github.com/RvlDX">
+    <img height="168" src="https://github-readme-stats.vercel.app/api?username=RvlDX&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9" alt="RevolverDX GitHub Stats" />
+  </a>
+  <a href="https://github.com/RvlDX">
+    <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RvlDX&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top Languages" />
+  </a>
+</p>
 
-   &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://discord.gg/9JFDQq7E" target="_blank"><img src="https://img.shields.io/badge/discord-%237289DA.svg?&style=flat&logo=discord&logoColor=white" /></a>
-   <a href="https://www.linkedin.com/in/rvldx?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="https://img.shields.io/badge/-revolverdx-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-   <a href="https://www.instagram.com/muhawlddn_024"><img src="https://img.shields.io/badge/-@muhawlddn_024-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
+<p align="center">
+  <a href="https://github.com/RvlDX">
+    <img src="https://streak-stats.demolab.com/?user=RvlDX&hide_border=true&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
+  </a>
+</p>
 
-   &nbsp;&#10022; I ussualy use Discord for chatting with friends.
-   
-   &nbsp;&#10022; I use LinkedIn to join extraordinary projects and also increase my teammate connections .
-  </p>
- </div>
-</div>
-<div>
- <div>
-  <p align="left">
-   &nbsp;&#10022; Developed by : RevolverDX
-   <br><br>
-   &nbsp;&#10022; Last Edited on: 24/05/2024 &#10022;
-  </p>
- </div>
-</div>
+<p align="center">
+  <a href="https://github.com/RvlDX">
+    <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RvlDX&theme=tokyonight" alt="Profile Details" />
+  </a>
+  <a href="https://github.com/RvlDX">
+    <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RvlDX&theme=tokyonight&utcOffset=7" alt="Productive Time" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RvlDX">
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RvlDX&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=c4b5fd&area=true&area_color=8b5cf6&title_color=a78bfa&hide_border=true&custom_title=RevolverDX%20Activity%20Graph" alt="RevolverDX Activity Graph" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2" alt="divider" />
+</p>
+
+<h3 align="center">GitHub Trophies</h3>
+
+<p align="center">
+  <a href="https://github.com/RvlDX">
+    <img src="https://github-trophies.vercel.app/?username=RvlDX&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="RevolverDX GitHub Trophies" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:8b5cf6,100:0d1117&height=2" alt="divider" />
+</p>
