@@ -20,7 +20,7 @@
 <h3 align="center">Tech Stack & Arsenal</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,laravel,php,js,py,java,html,css,tailwind,bootstrap,htmx,wordpress,bash,android,linux,debian,ubuntu,windows,mysql,git,github,vscode&perline=12&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=vue,laravel,php,js,py,java,html,css,tailwind,bootstrap,htmx,wordpress,bash,c,cpp,android,linux,debian,ubuntu,windows,mysql,git,github,vscode&perline=12&theme=dark" alt="Tech Stack" />
 </p>
 
 <p align="center">
