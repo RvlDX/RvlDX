@@ -10,8 +10,6 @@
   <a href="https://discord.gg/9JFDQq7E"><img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=8b5cf6" alt="Discord" /></a>
   <a href="https://www.linkedin.com/in/rvldx"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/muhawlddn_024"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=8b5cf6" alt="Instagram" /></a>
-  <a href="https://github.com/RvlDX?tab=followers"><img src="https://img.shields.io/github/followers/RvlDX?label=Followers&style=for-the-badge&color=8b5cf6&labelColor=0d1117&logo=github&logoColor=a78bfa" alt="Followers" /></a>
-  <a href="https://github.com/RvlDX?tab=repositories"><img src="https://img.shields.io/github/stars/RvlDX?affiliations=OWNER&label=Stars&style=for-the-badge&color=8b5cf6&labelColor=0d1117&logo=github&logoColor=a78bfa" alt="Stars" /></a>
   <img src="https://komarev.com/ghpvc/?username=RvlDX&label=VIEWS&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
 </p>
 
